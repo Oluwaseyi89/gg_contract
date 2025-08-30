@@ -1,6 +1,11 @@
 pub mod interface {}
 
-pub mod contract {}
+pub mod contract {
+    pub mod gasless_gossip;
+    pub mod sticker_contract;
+    pub mod community_sticker_usage;
+
+}
 
 pub mod components {
     pub mod message {
